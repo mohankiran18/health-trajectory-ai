@@ -1,0 +1,17 @@
+{
+  "random_state": 42,
+  "window_size": 7,
+  "input_dim": 46,
+  "best_k": 10,
+  "pca_components": 2,
+  "silhouette": 0.7477854838928296,
+  "davies_bouldin": 0.5232995437477792,
+  "calinski_harabasz": 1364.39879798273,
+  "cluster_algorithm": "GMM(k=10,pca=2)",
+  "cluster_model_family": "gmm",
+  "explained_variance": 0.42704569662804737,
+  "if_contamination": 0.05,
+  "ae_threshold": 1.4063821349171326,
+  "ae_threshold_percentile": 95,
+  "anomaly_strategy": "if_autoencoder_agreement"
+}

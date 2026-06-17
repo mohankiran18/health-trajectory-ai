@@ -1,0 +1,27 @@
+{
+  "dataset": {
+    "daily_rows": 2740,
+    "feature_windows": 2364,
+    "users": 63,
+    "features_used": 46
+  },
+  "split": {
+    "train": 1630,
+    "val": 339,
+    "test": 395
+  },
+  "best_model": {
+    "algo": "GMM(k=10,pca=2)",
+    "family": "gmm",
+    "k": 10,
+    "pca": 2,
+    "explained_var": 0.42704569662804737,
+    "silhouette": 0.7477854838928296,
+    "davies_bouldin": 0.5232995437477792,
+    "calinski_harabasz": 1364.39879798273,
+    "noise_rate": 0.0,
+    "n_clusters": 10
+  },
+  "n_anomalies": 66,
+  "anomaly_rate": 0.027918781725888325
+}

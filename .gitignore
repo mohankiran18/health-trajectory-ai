@@ -1,0 +1,65 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+backend/.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+.ipython/
+.jupyter_runtime/
+.jupyter_config/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+*.tsbuildinfo
+out/
+build/
+dist/
+
+# Runtime data, generated artifacts, and local uploads
+.tmp/
+.repo_backup/
+outputs/
+analysis_outputs/
+dataset/processed/
+dataset/uploads/
+dataset/logs/
+dataset/*.db
+dataset/*.db-*
+test_uploads/
+*.log
+*.out.log
+*.err.log
+
+# Model binaries and generated reports
+backend/models/*.pkl
+backend/models/*.h5
+backend/models/*.npy
+*.pdf
+
+# Archives and large raw exports
+archive/
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

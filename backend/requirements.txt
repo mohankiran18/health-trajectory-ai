@@ -1,0 +1,40 @@
+# Health Trajectory AI backend requirements
+# Python 3.10 recommended.
+
+# Core data science
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.1
+
+# Machine learning
+scikit-learn==1.3.0
+joblib==1.3.1
+tensorflow==2.13.0
+tslearn==0.6.3
+pyod==1.1.0
+umap-learn==0.5.3
+
+# Visualization and reports
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.15.0
+reportlab==4.2.5
+
+# Backend API
+fastapi==0.95.2
+uvicorn==0.22.0
+python-multipart==0.0.6
+pydantic==1.10.13
+httpx==0.23.3
+python-dotenv==1.0.0
+google-generativeai==0.8.3
+
+# Notebook support
+ipykernel==6.25.0
+jupyter-client==7.4.9
+jupyter-core==5.3.1
+notebook==6.5.6
+
+# Utilities and tests
+tqdm==4.65.0
+pytest==8.4.2

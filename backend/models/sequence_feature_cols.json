@@ -1,0 +1,12 @@
+[
+  "TotalSteps",
+  "Calories",
+  "VeryActiveMinutes",
+  "SedentaryMinutes",
+  "TotalMinutesAsleep",
+  "hr_mean",
+  "hr_std",
+  "sleep_observed",
+  "hr_observed",
+  "segment_missingness_mean"
+]
